@@ -73,8 +73,8 @@ The measured textural and chemical characteristics connect to reconstruction of 
 
 ## Current results
 
-The work enables quantitative analysis of connected pore networks, porosity, permeability, pore connectivity, anisotropy, vesicularity, and eruption-related textural characteristics. 
+The work enables quantitative analysis of connected pore networks, porosity, permeability, pore connectivity, anisotropy, vesicularity, and eruption-related textural characteristics.
+
 ## Research outputs
 
 We are still working on bridging the physical and chemical results, but our big product from this is PyRo-FOAMS, successor to Thomas Shea's FOAMS program.
-

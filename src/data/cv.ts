@@ -125,7 +125,8 @@ export const education: CvEducation = {
     'Statistical Physics',
     'Quantum Mechanics',
   ],
-  fieldwork: 'Fieldwork conducted at Kīlauea volcano, recording episode 49 and 50 for automated eruptive parameter analysis. Geology of the American Southwest: Understanding the formation of the American southwest through field observations by rafting the Grand Canyon.',
+  fieldwork:
+    'Fieldwork conducted at Kīlauea volcano, recording episode 49 and 50 for automated eruptive parameter analysis. Geology of the American Southwest: Understanding the formation of the American southwest through field observations by rafting the Grand Canyon.',
 };
 
 // ------------------------------------------------------------------ //

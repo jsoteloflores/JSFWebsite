@@ -45,6 +45,8 @@ export interface ResearchSoftware {
   name: string;
   /** Brief description */
   description: string;
+  /** Public repository URL, when available */
+  repositoryUrl?: string;
   /** Optional project ID if corresponding project exists */
   projectId?: string;
 }
@@ -139,6 +141,7 @@ export const researchSoftware: ResearchSoftware[] = [
     name: 'PyRo-FOAMS',
     description:
       "Python workflow for vesicle segmentation and stereological analysis, built as an evolution of Shea et al.'s FOAMS (2010) work.",
+    repositoryUrl: 'https://github.com/jsoteloflores/PyRo-FOAMS',
     projectId: 'ijen-pyroclast-microct-analysis',
   },
   {

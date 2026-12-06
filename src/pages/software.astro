@@ -24,6 +24,16 @@ import { researchSoftware } from '../data/scholarly-output';
               <span class="sw-entry__label">RESEARCH SOFTWARE</span>
               <h2 class="sw-entry__name">{software.name}</h2>
               <p class="sw-entry__description">{software.description}</p>
+              {software.repositoryUrl && (
+                <a
+                  href={software.repositoryUrl}
+                  class="sw-entry__action"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                >
+                  Access PyRo-FOAMS
+                </a>
+              )}
               {software.projectId && (
                 <a href={`/research/${software.projectId}`} class="sw-entry__link">
                   Related research →
@@ -84,6 +94,29 @@ import { researchSoftware } from '../data/scholarly-output';
     line-height: 1.6;
     color: var(--color-text-secondary);
     margin: 0;
+  }
+
+  .sw-entry__action {
+    border: 1px solid var(--color-wine);
+    border-radius: var(--radius-sm);
+    color: var(--color-wine);
+    font-size: 0.875rem;
+    padding: 0.5rem 0.75rem;
+    text-decoration: none;
+    transition:
+      color 0.2s,
+      background-color 0.2s;
+    width: fit-content;
+  }
+
+  .sw-entry__action:hover {
+    background-color: var(--color-wine);
+    color: var(--color-ivory);
+  }
+
+  .sw-entry__action:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
   }
 
   .sw-entry__link {
